@@ -1,0 +1,14 @@
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Array\Array\bin\Debug\net8.0\Array.exe
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Array\Array\bin\Debug\net8.0\Array.deps.json
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Array\Array\bin\Debug\net8.0\Array.runtimeconfig.json
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Array\Array\bin\Debug\net8.0\Array.dll
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Array\Array\bin\Debug\net8.0\Array.pdb
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Array\Array\obj\Debug\net8.0\Array.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Array\Array\obj\Debug\net8.0\Array.AssemblyInfoInputs.cache
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Array\Array\obj\Debug\net8.0\Array.AssemblyInfo.cs
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Array\Array\obj\Debug\net8.0\Array.csproj.CoreCompileInputs.cache
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Array\Array\obj\Debug\net8.0\Array.dll
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Array\Array\obj\Debug\net8.0\refint\Array.dll
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Array\Array\obj\Debug\net8.0\Array.pdb
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Array\Array\obj\Debug\net8.0\Array.genruntimeconfig.cache
+C:\Users\Аэлина\Desktop\AcademyTop\C#\Array\Array\obj\Debug\net8.0\ref\Array.dll
